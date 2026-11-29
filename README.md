@@ -6,8 +6,9 @@ forecast holds up when it is tested against data it has not seen?
 
 **[Open ERPWAM](https://davidoffichw.github.io/ERPWAM/)**
 
-Juniper Works gives you 18 assets and 18 months of repeatable daily
-observations, so you can use the whole app without uploading anything.
+Juniper Works is a synthetic example dataset with 18 fictional assets and
+18 months of reproducible daily observations. It lets you explore the app
+without uploading anything.
 
 ## What you can do
 
