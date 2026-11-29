@@ -1,6 +1,7 @@
 # Reproducibility
 
-The Juniper Works generator uses seed `4271903`, generator version `1`, UTC
+Juniper Works contains synthetic observations, not measured operational data.
+The generator uses seed `4271903`, generator version `1`, UTC
 daily timestamps, fixed asset definitions, and explicit equations.
 Repeated generation produces the same canonical SHA-256 dataset identity.
 
